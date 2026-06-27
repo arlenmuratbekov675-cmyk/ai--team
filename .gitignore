@@ -1,0 +1,7 @@
+﻿.groq_key
+.openai_key
+.openrouter_key
+memory.json
+team_improved_*.py
+__pycache__/
+*.pyc
