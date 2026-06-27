@@ -5,3 +5,7 @@ memory.json
 team_improved_*.py
 __pycache__/
 *.pyc
+
+traces.jsonl
+team_v5.py
+team.py.bak
